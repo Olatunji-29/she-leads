@@ -1,0 +1,325 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+#nav{
+    padding:0px 70px;
+    gap: 10px;
+    margin-bottom: 10px;
+    z-index: 9999;
+    width: 100%;
+    position: relative;
+
+}
+
+#burger{
+    display: none;
+    
+}
+
+#burger-card{
+    width: 32%;
+    height: 100%;
+    background-color: whitesmoke;
+    position: absolute;
+    top: 0px;
+    z-index: 9999;
+    display: none;
+}
+
+#burger-list{
+    list-style: none;
+}
+
+#burger-anchor{
+    text-decoration: none;
+    color: black;
+    margin: 6%;
+}
+
+
+
+@media (max-width:1023px){
+
+    body{
+        overflow-x: hidden;
+    }
+    #nav{
+        padding: 10px;
+        margin: 0;
+        justify-content: space-between;
+        overflow: hidden;
+    }
+
+
+    #nav ul{
+        display: none;
+    }
+
+    #nav button{
+        display: none;
+    }
+
+    #burger{
+        display: flex;
+    }
+
+    #burger-card{
+        display: none;
+    }
+
+   
+
+    }
+
+
+#button{
+    
+    background-color: blue;
+    color: white;
+    font-weight: 600;
+    width: 140px;
+    height: 50px;
+    margin-left: 100px;
+    
+}
+
+#drop{
+    display: flex;
+    align-items: center;
+}
+
+#rel{
+    position: relative;
+}
+
+#abs{
+    position: absolute;
+    left: 280px;
+}
+
+#gap{
+    display: flex;
+    gap: 65px;
+}
+
+#gap a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+#gap:hover{
+    background-color: rgb(147, 147, 165);
+    width: 100%;
+
+}
+
+
+.dropdown{
+    position: relative;
+}
+
+
+.dropdown-card{
+    background-color: rgb(218, 218, 226);
+    width: 200px;
+    height: 100px;
+    display: none;
+    position: absolute;
+    margin-left: -30px;
+    transition: 1s;
+    animation: card 2s forwards 1 ;
+    z-index: 9999;
+}
+
+@keyframes card {
+    from{
+        transform: translate(0px) ;
+    }
+
+    to{
+        transform: translate(20px);
+    }
+}
+
+#hove:hover{
+    background-color: rgb(167, 167, 185);
+   
+}
+
+
+#hover:hover{
+    background-color: rgb(167, 167, 185);
+    padding: 7px 7px;
+}
+.dropdown:hover .dropdown-card{
+    display: block;
+}
+
+
+.drop-icon{
+    display: flex;
+    align-items: center;
+}
+
+.drop-icon img{
+    cursor: pointer;
+}
+
+nav ul{
+    display: flex;
+    gap: 20px;
+}
+
+nav li{
+    list-style: none;
+}
+
+nav li a{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+}
+
+
+
+
+.card2{
+  background-color: #8a91a7;
+    width: 200px;
+    height: 80px;
+    display: none;
+    position: absolute;
+    z-index: 9999;
+}
+
+.dropdown2:hover .card2{
+    display: block;
+}
+
+
+.card3{
+  background-color: #c3c6d1;
+    width: 200px;
+    height: 100px;
+    display: none;
+    position: absolute;
+    transition: 1s;
+    animation: card 2s forwards 1 ;
+    z-index: 9999;
+}
+
+.dropdown3:hover .card3{
+    display: block;
+}
+
+
+.card4{
+  background-color: #8a91a7;
+    width: 200px;
+    height: 80px;
+    display: none;
+    position: absolute;
+    z-index: 9999;
+}
+
+.dropdown4:hover .card4{
+    display: block;
+}
+
+.card5{
+  background-color: #b9bcc9;
+    width: 200px;
+    height: 200px;
+    display: none;
+    position: absolute;
+    transition: 1s;
+    animation: card 2s forwards 1 ;
+    z-index: 9999;
+}
+
+.card5 div{
+    margin-bottom: 13px;
+}
+
+.dropdown5:hover .card5{
+    display: block;
+}
+
+
+.card6{
+  background-color: #c3c6d1;
+    width: 200px;
+    height: 40px;
+    display: none;
+    position: absolute;
+    text-align: center;
+    transition: 1s;
+    animation: card 2s forwards 1 ;
+}
+
+.dropdown6:hover .card6{
+    display: block;
+}
+
+
+#caro{
+    margin-top: -380px;
+    text-align: start;
+}
+
+#caro p{
+    font-size: 49px;
+    font-weight: 600;
+     text-shadow: 2px 2px 1px rgb(71, 70, 70);
+}
+
+#caro span{
+    font-size: 19px;
+}
+
+#caro button{
+    background-color: #0087db;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-weight: 600;
+}
+
+#caro button::after{
+    content: ">";
+    margin-left: 10px;
+}
+
+
+#caro2{
+    position: absolute;
+    top: 170px;
+    text-align: start;
+}
+
+#caro2 h5{
+    font-size: 45px;
+    font-weight: 600;
+    text-shadow: 2px 2px 1px rgb(71, 70, 70);
+}
+
+
+
+#caro2 button{
+    background-color: #0087db;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-weight: 600;
+}
+
+#caro2 button::after{
+    content: ">";
+    margin-left: 10px;
+}
